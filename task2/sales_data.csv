@@ -1,0 +1,26 @@
+Date,Product,Category,Units_Sold,Unit_Price,Region,Salesperson
+2024-01-05,Widget A,Electronics,120,49.99,North,Alice
+2024-01-08,Widget B,Electronics,85,79.99,South,Bob
+2024-01-10,Gadget X,Accessories,200,19.99,East,Carol
+2024-01-15,Widget A,Electronics,95,49.99,West,Dave
+2024-01-18,Gadget Y,Accessories,310,24.99,North,Alice
+2024-01-22,Widget B,Electronics,60,79.99,East,Carol
+2024-01-25,Gadget X,Accessories,175,19.99,South,Bob
+2024-02-02,Widget A,Electronics,140,49.99,East,Dave
+2024-02-06,Gadget Z,Accessories,250,34.99,West,Alice
+2024-02-10,Widget B,Electronics,110,79.99,North,Bob
+2024-02-14,Gadget Y,Accessories,190,24.99,South,Carol
+2024-02-18,Widget A,Electronics,130,49.99,West,Dave
+2024-02-22,Gadget X,Accessories,220,19.99,North,Alice
+2024-02-28,Widget B,Electronics,75,79.99,East,Bob
+2024-03-03,Gadget Z,Accessories,300,34.99,South,Carol
+2024-03-07,Widget A,Electronics,160,49.99,North,Dave
+2024-03-11,Gadget Y,Accessories,275,24.99,West,Alice
+2024-03-15,Widget B,Electronics,90,79.99,East,Bob
+2024-03-20,Gadget X,Accessories,195,19.99,South,Carol
+2024-03-25,Gadget Z,Accessories,280,34.99,North,Dave
+2024-03-28,Widget A,Electronics,145,49.99,West,Alice
+2024-04-02,Gadget Y,Accessories,320,24.99,East,Bob
+2024-04-06,Widget B,Electronics,100,79.99,South,Carol
+2024-04-10,Gadget Z,Accessories,260,34.99,West,Dave
+2024-04-15,Widget A,Electronics,175,49.99,North,Alice
